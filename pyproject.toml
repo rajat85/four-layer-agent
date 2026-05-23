@@ -1,0 +1,21 @@
+[project]
+name = "eag-v3-session6-agent"
+version = "0.1.0"
+description = "Session 6 cognitive-layer agent using LLM Gateway V3 and MCP stdio tools."
+requires-python = ">=3.11"
+dependencies = [
+    "crawl4ai>=0.7.0",
+    "ddgs>=9.0.0",
+    "fastapi>=0.110",
+    "httpx>=0.27",
+    "jsonschema>=4.21",
+    "mcp>=1.10.0",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "tavily-python>=0.7.0",
+    "uvicorn[standard]>=0.27",
+]
+
+[tool.uv]
+package = false
+
